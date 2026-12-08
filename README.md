@@ -18,3 +18,8 @@ tail -n 20 download.log
 
 Logda dosyanın 76 saniyede tamamen indirildiğini gördüm.
 Ubuntu kapatılırsa indirme de durur.
+
+Indirme sonucunu mail olarak gonderecek sekilde guncelledim.
+Basariliysa tamamlandi, basarisizsa hata mesaji geliyor.
+Mail gondermek icin msmtp kullandim.
+Sifre iceren .msmtprc dosyasi projeye eklenmedi.
